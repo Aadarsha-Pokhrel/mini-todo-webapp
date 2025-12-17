@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = "stylesheet" href="/stylesheets/style.css">
+   <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+ 
+    <div class="bg-zinc-800 text-white">
+        <form action="/changeName/<%= fileName %>" method="post">
+            <input type="text" class="bg-bluw-400 mt-2 px-5 py-2 text-black" placeholder="enter the new name" name="newName">
+            <input class="bg-blue-600 mt-2 px-5 py-2" type="submit" value="change name">
+        </form>
+    </div>
+ 
+</body>
+</html>

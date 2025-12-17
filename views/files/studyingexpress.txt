@@ -1,0 +1,1 @@
+basically I have to study the framework express.js This is a framework of javascript which handles all the request and sending response. basically it is used to create routes
